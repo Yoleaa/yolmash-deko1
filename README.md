@@ -1,0 +1,1 @@
+# yolmash-deko1
